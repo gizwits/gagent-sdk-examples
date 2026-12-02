@@ -9,7 +9,7 @@ import tempfile
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
-CHIPS = ("c2", "c3", "c5")
+CHIPS = ("c2", "c3", "c5", "c6", "c61", "s3")
 PK, PS = "1" * 32, "2" * 32
 
 

@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "example": "s3_iot_basic",
+  "target": "esp32s3",
+  "cloud_provider": "gizwits",
+  "ble_protocol": "v2",
+  "camera": false,
+  "idf_revision": "2f8327156dd1f3c010413a6d47c9f86a607be498",
+  "compiler_version": "15.2.0",
+  "producer_version": "a57ec0edf233",
+  "manifest_sha256": "56abf7e07d8726ce870db4c71728aad08bdea776c860a59160c8923796fcfa99"
+}
